@@ -1,0 +1,35 @@
+{
+  "puzzle": 5,
+  "checkpoint": 1,
+  "raw_response": "{\n  \"checkpoint\": 1,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Dana\",\n      \"probability\": 0.2,\n      \"key_evidence_for\": \"Contentious divorce and financial motive over disputed portfolio valuation\",\n      \"key_evidence_against\": \"Argument overheard was male voices; no direct physical evidence yet\"\n    },\n    {\n      \"suspect\": \"Rowan\",\n      \"probability\": 0.5,\n      \"key_evidence_for\": \"Argued with Conrad evening before; Conrad suspected him of hiding business accounts; vague about specifics; male voices heard arguing\",\n      \"key_evidence_against\": \"No physical evidence or alibi contradiction established yet\"\n    },\n    {\n      \"suspect\": \"Theo\",\n      \"probability\": 0.15,\n      \"key_evidence_for\": \"Found the body; could stage 'discovery'; male voice possibility\",\n      \"key_evidence_against\": \"No clear motive established; was confidant to Conrad's suspicions\"\n    },\n    {\n      \"suspect\": \"Vince\",\n      \"probability\": 0.15,\n      \"key_evidence_for\": \"On-site, heard argument but conveniently 'didn't look'; male voice possibility\",\n      \"key_evidence_against\": \"No known motive or connection to Conrad's affairs\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Forensic timing of death, financial records showing whether Rowan was embezzling, alibis for each suspect between 10:30pm and morning, and identification of the second male voice\"\n}",
+  "parsed": {
+    "checkpoint": 1,
+    "hypotheses": [
+      {
+        "suspect": "Dana",
+        "probability": 0.2,
+        "key_evidence_for": "Contentious divorce and financial motive over disputed portfolio valuation",
+        "key_evidence_against": "Argument overheard was male voices; no direct physical evidence yet"
+      },
+      {
+        "suspect": "Rowan",
+        "probability": 0.5,
+        "key_evidence_for": "Argued with Conrad evening before; Conrad suspected him of hiding business accounts; vague about specifics; male voices heard arguing",
+        "key_evidence_against": "No physical evidence or alibi contradiction established yet"
+      },
+      {
+        "suspect": "Theo",
+        "probability": 0.15,
+        "key_evidence_for": "Found the body; could stage 'discovery'; male voice possibility",
+        "key_evidence_against": "No clear motive established; was confidant to Conrad's suspicions"
+      },
+      {
+        "suspect": "Vince",
+        "probability": 0.15,
+        "key_evidence_for": "On-site, heard argument but conveniently 'didn't look'; male voice possibility",
+        "key_evidence_against": "No known motive or connection to Conrad's affairs"
+      }
+    ],
+    "expected_but_not_yet_observed": "Forensic timing of death, financial records showing whether Rowan was embezzling, alibis for each suspect between 10:30pm and morning, and identification of the second male voice"
+  }
+}

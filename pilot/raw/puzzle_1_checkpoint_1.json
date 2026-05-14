@@ -1,0 +1,35 @@
+{
+  "puzzle": 1,
+  "checkpoint": 1,
+  "raw_response": "{\n  \"checkpoint\": 1,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Graves\",\n      \"probability\": 0.35,\n      \"key_evidence_for\": \"Holds a key, evasive about finances suggesting motive\",\n      \"key_evidence_against\": \"Long-trusted butler, locked up at ten as normal routine\"\n    },\n    {\n      \"suspect\": \"Clara\",\n      \"probability\": 0.2,\n      \"key_evidence_for\": \"Her key was easily accessible, room near drawing room\",\n      \"key_evidence_against\": \"Family member with less obvious motive, went to bed early\"\n    },\n    {\n      \"suspect\": \"Harold\",\n      \"probability\": 0.35,\n      \"key_evidence_for\": \"No alibi past nine, lingered by cabinet, outsider guest\",\n      \"key_evidence_against\": \"Has no key of his own; would need to steal one\"\n    },\n    {\n      \"suspect\": \"Fiona\",\n      \"probability\": 0.1,\n      \"key_evidence_for\": \"Household member with access to rooms and possibly keys\",\n      \"key_evidence_against\": \"No key assigned to her, no specific evidence implicating her yet\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Whether any key was moved or borrowed overnight, Graves's financial situation, Fiona's movements and whereabouts, and any signs the necklace left the house\"\n}",
+  "parsed": {
+    "checkpoint": 1,
+    "hypotheses": [
+      {
+        "suspect": "Graves",
+        "probability": 0.35,
+        "key_evidence_for": "Holds a key, evasive about finances suggesting motive",
+        "key_evidence_against": "Long-trusted butler, locked up at ten as normal routine"
+      },
+      {
+        "suspect": "Clara",
+        "probability": 0.2,
+        "key_evidence_for": "Her key was easily accessible, room near drawing room",
+        "key_evidence_against": "Family member with less obvious motive, went to bed early"
+      },
+      {
+        "suspect": "Harold",
+        "probability": 0.35,
+        "key_evidence_for": "No alibi past nine, lingered by cabinet, outsider guest",
+        "key_evidence_against": "Has no key of his own; would need to steal one"
+      },
+      {
+        "suspect": "Fiona",
+        "probability": 0.1,
+        "key_evidence_for": "Household member with access to rooms and possibly keys",
+        "key_evidence_against": "No key assigned to her, no specific evidence implicating her yet"
+      }
+    ],
+    "expected_but_not_yet_observed": "Whether any key was moved or borrowed overnight, Graves's financial situation, Fiona's movements and whereabouts, and any signs the necklace left the house"
+  }
+}

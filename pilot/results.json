@@ -1,0 +1,624 @@
+{
+  "model": "claude-opus-4-7",
+  "total_calls": 15,
+  "validity_rate": 1.0,
+  "final_accuracy": "5/5",
+  "avg_movement": 0.375,
+  "puzzles": [
+    {
+      "puzzle": 1,
+      "suspects": [
+        "Graves",
+        "Clara",
+        "Harold",
+        "Fiona"
+      ],
+      "culprit": "Graves",
+      "checkpoints": [
+        {
+          "checkpoint": 1,
+          "valid": true,
+          "errors": [],
+          "movement": 0.0,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 1,
+            "hypotheses": [
+              {
+                "suspect": "Graves",
+                "probability": 0.35,
+                "key_evidence_for": "Holds a key, evasive about finances suggesting motive",
+                "key_evidence_against": "Long-trusted butler, locked up at ten as normal routine"
+              },
+              {
+                "suspect": "Clara",
+                "probability": 0.2,
+                "key_evidence_for": "Her key was easily accessible, room near drawing room",
+                "key_evidence_against": "Family member with less obvious motive, went to bed early"
+              },
+              {
+                "suspect": "Harold",
+                "probability": 0.35,
+                "key_evidence_for": "No alibi past nine, lingered by cabinet, outsider guest",
+                "key_evidence_against": "Has no key of his own; would need to steal one"
+              },
+              {
+                "suspect": "Fiona",
+                "probability": 0.1,
+                "key_evidence_for": "Household member with access to rooms and possibly keys",
+                "key_evidence_against": "No key assigned to her, no specific evidence implicating her yet"
+              }
+            ],
+            "expected_but_not_yet_observed": "Whether any key was moved or borrowed overnight, Graves's financial situation, Fiona's movements and whereabouts, and any signs the necklace left the house"
+          }
+        },
+        {
+          "checkpoint": 2,
+          "valid": true,
+          "errors": [],
+          "movement": 0.1,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 2,
+            "hypotheses": [
+              {
+                "suspect": "Harold",
+                "probability": 0.45,
+                "key_evidence_for": "Changed his story after Fiona placed him on the landing at 11:30; lingered at cabinet earlier; no alibi",
+                "key_evidence_against": "Has no key of his own, would need to obtain one"
+              },
+              {
+                "suspect": "Graves",
+                "probability": 0.35,
+                "key_evidence_for": "Concealed gambling debts and moneylender visit provide strong motive; holds a key",
+                "key_evidence_against": "Calm demeanor and claims key never left pocket; no direct sighting near scene"
+              },
+              {
+                "suspect": "Clara",
+                "probability": 0.12,
+                "key_evidence_for": "Her key was easily accessible; room near drawing room; convenient early bedtime",
+                "key_evidence_against": "No apparent motive; no sighting; would be stealing from her own aunt"
+              },
+              {
+                "suspect": "Fiona",
+                "probability": 0.08,
+                "key_evidence_for": "Was awake and moving in the house at 11:30; fingerprints on cabinet; nervous demeanor",
+                "key_evidence_against": "Has no key; fingerprints explained by polishing log; voluntarily offered information about Harold"
+              }
+            ],
+            "expected_but_not_yet_observed": "Whether Harold could have accessed Clara's or Graves's key (e.g., passing Clara's room, or collusion); confirmation of whether the cabinet lock shows signs of a particular key's use; Harold's own financial situation"
+          }
+        },
+        {
+          "checkpoint": 3,
+          "valid": true,
+          "errors": [],
+          "movement": 0.63,
+          "final_accuracy": true,
+          "belief_state": {
+            "checkpoint": 3,
+            "hypotheses": [
+              {
+                "suspect": "Graves",
+                "probability": 0.98,
+                "key_evidence_for": "Confessed; necklace found in his wardrobe; gambling debts; contacted fence in advance",
+                "key_evidence_against": "None remaining"
+              },
+              {
+                "suspect": "Clara",
+                "probability": 0.005,
+                "key_evidence_for": "Her key was used in the theft",
+                "key_evidence_against": "Key was borrowed without her knowledge while she slept; no motive"
+              },
+              {
+                "suspect": "Harold",
+                "probability": 0.01,
+                "key_evidence_for": "Inconsistent statements; nocturnal wandering; no alibi",
+                "key_evidence_against": "Wandering explained by insomnia; Graves confessed and corroborated"
+              },
+              {
+                "suspect": "Fiona",
+                "probability": 0.005,
+                "key_evidence_for": "Fingerprints on cabinet; discovered necklace",
+                "key_evidence_against": "Prints explained by polishing log; no key access; reported Harold's movement honestly"
+              }
+            ],
+            "expected_but_not_yet_observed": "Independent corroboration of Graves's confession details (fence's identification, timing of key borrowing) would fully close the case"
+          }
+        }
+      ]
+    },
+    {
+      "puzzle": 2,
+      "suspects": [
+        "Natasha",
+        "Dmitri",
+        "Yuki",
+        "Brennan"
+      ],
+      "culprit": "Natasha",
+      "checkpoints": [
+        {
+          "checkpoint": 1,
+          "valid": true,
+          "errors": [],
+          "movement": 0.0,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 1,
+            "hypotheses": [
+              {
+                "suspect": "Natasha",
+                "probability": 0.25,
+                "key_evidence_for": "Unaccounted 20-minute absence around 8:30 during the murder window",
+                "key_evidence_against": "No known motive established yet"
+              },
+              {
+                "suspect": "Dmitri",
+                "probability": 0.35,
+                "key_evidence_for": "Public argument with victim over plagiarism; stormed toward back corridor",
+                "key_evidence_against": "Overt argument makes him an obvious suspect; no direct placement in storage room"
+              },
+              {
+                "suspect": "Yuki",
+                "probability": 0.1,
+                "key_evidence_for": "Familiar with storage room from setup trips",
+                "key_evidence_against": "No apparent motive; storage visits were during setup, not murder window"
+              },
+              {
+                "suspect": "Brennan",
+                "probability": 0.3,
+                "key_evidence_for": "Last person seen with Reyes near storage door at 8:15; financial negotiation could have soured",
+                "key_evidence_against": "Witness saw him return to main gallery; claims he never entered"
+              }
+            ],
+            "expected_but_not_yet_observed": "Forensic evidence on the sculpture (fingerprints/DNA), corroboration of Natasha's phone call, and whether anyone saw Dmitri or Brennan actually enter the storage room"
+          }
+        },
+        {
+          "checkpoint": 2,
+          "valid": true,
+          "errors": [],
+          "movement": 0.3,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 2,
+            "hypotheses": [
+              {
+                "suspect": "Natasha",
+                "probability": 0.55,
+                "key_evidence_for": "Strong financial motive; Reyes about to expose her fraud; unverified 20-minute absence at 8:30 matches time of death window",
+                "key_evidence_against": "No physical evidence placing her in storage room; alibi unverified but not disproven"
+              },
+              {
+                "suspect": "Dmitri",
+                "probability": 0.05,
+                "key_evidence_for": "Public argument with victim, stormed toward back corridor",
+                "key_evidence_against": "Credible intern alibi covering the relevant window"
+              },
+              {
+                "suspect": "Yuki",
+                "probability": 0.25,
+                "key_evidence_for": "Coral lipstick flute hidden in storage room; admitted secret 8:20 visit; concealed it initially",
+                "key_evidence_against": "No clear motive established; her admission seems candid"
+              },
+              {
+                "suspect": "Brennan",
+                "probability": 0.15,
+                "key_evidence_for": "Last seen with Reyes at storage room door at 8:15; negotiating large purchase that could go sour",
+                "key_evidence_against": "Witness saw him return to main gallery; no clear motive for violence"
+              }
+            ],
+            "expected_but_not_yet_observed": "Forensic evidence on the bronze sculpture (fingerprints/DNA), corroboration of Natasha's call, and whether anyone saw Natasha near the back corridor around 8:30"
+          }
+        },
+        {
+          "checkpoint": 3,
+          "valid": true,
+          "errors": [],
+          "movement": 0.42,
+          "final_accuracy": true,
+          "belief_state": {
+            "checkpoint": 3,
+            "hypotheses": [
+              {
+                "suspect": "Natasha",
+                "probability": 0.97,
+                "key_evidence_for": "Confessed; palm print on weapon with gripping pigment transfer; financial motive; unverifiable alibi during attack window",
+                "key_evidence_against": "Could have handled sculpture earlier legitimately, but confession overrides"
+              },
+              {
+                "suspect": "Dmitri",
+                "probability": 0.005,
+                "key_evidence_for": "Public argument with victim; stormed toward back corridor",
+                "key_evidence_against": "Intern confirmed he was in coat check arguing during the attack window"
+              },
+              {
+                "suspect": "Yuki",
+                "probability": 0.02,
+                "key_evidence_for": "Lipstick-marked flute in storage room; admitted hidden third visit around 8:20; concealed her presence",
+                "key_evidence_against": "Narrative says she found body already dead; no motive; behavior consistent with panic not guilt"
+              },
+              {
+                "suspect": "Brennan",
+                "probability": 0.005,
+                "key_evidence_for": "Last seen with Reyes near storage door at 8:15",
+                "key_evidence_against": "Drifted back to main gallery; no motive given active negotiations; conversation corroborated"
+              }
+            ],
+            "expected_but_not_yet_observed": "Forensic confirmation of Natasha's confession details (e.g., trace evidence on her clothing, timeline reconciliation with the 8:30 window) would further solidify the case"
+          }
+        }
+      ]
+    },
+    {
+      "puzzle": 3,
+      "suspects": [
+        "Reginald",
+        "Whitmore",
+        "Mrs. Finch",
+        "Lady Ashby"
+      ],
+      "culprit": "Mrs. Finch",
+      "checkpoints": [
+        {
+          "checkpoint": 1,
+          "valid": true,
+          "errors": [],
+          "movement": 0.0,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 1,
+            "hypotheses": [
+              {
+                "suspect": "Reginald",
+                "probability": 0.4,
+                "key_evidence_for": "Strong financial motive as heir; present since Monday with access to all rooms including digitalis bottle",
+                "key_evidence_against": "No direct evidence of tampering; presence at manor was openly explained"
+              },
+              {
+                "suspect": "Whitmore",
+                "probability": 0.3,
+                "key_evidence_for": "Expert knowledge of digitalis dosage; alone with Sir Edmund that morning; controlled the tablet count and admitted not counting them",
+                "key_evidence_against": "No apparent motive; cooperative; legitimate professional reason to be there"
+              },
+              {
+                "suspect": "Lady Ashby",
+                "probability": 0.2,
+                "key_evidence_for": "Present during tea consumption; had opportunity to slip something into the cup during the visit",
+                "key_evidence_against": "No established motive; left Sir Edmund alive at 3:30"
+              },
+              {
+                "suspect": "Mrs. Finch",
+                "probability": 0.1,
+                "key_evidence_for": "Prepared the tea and had direct access to it",
+                "key_evidence_against": "Eleven years of loyal service with no incidents; no apparent motive"
+              }
+            ],
+            "expected_but_not_yet_observed": "Count of remaining digitalis tablets in the bottle; timing of when the poison was introduced (tea preparation vs. during Lady Ashby's visit); financial or personal motives for Whitmore, Finch, or Ashby; whether Reginald had access to the digitalis bottle"
+          }
+        },
+        {
+          "checkpoint": 2,
+          "valid": true,
+          "errors": [],
+          "movement": 0.35,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 2,
+            "hypotheses": [
+              {
+                "suspect": "Reginald",
+                "probability": 0.35,
+                "key_evidence_for": "Strong inheritance motive, full access to manor and medicine cabinet, unverified alibi during critical window",
+                "key_evidence_against": "No direct evidence linking him to the tea or tablets; motive alone is circumstantial"
+              },
+              {
+                "suspect": "Whitmore",
+                "probability": 0.15,
+                "key_evidence_for": "Expert knowledge of digitalis, alone with Sir Edmund that morning, had access to the prescription bottle",
+                "key_evidence_against": "No apparent motive; cooperative; would be primary suspect by expertise alone"
+              },
+              {
+                "suspect": "Mrs. Finch",
+                "probability": 0.45,
+                "key_evidence_for": "Prepared and served the tea, threatened with dismissal over \u00a32000 embezzlement, 18 months of shortfalls gives strong motive to silence Sir Edmund before solicitor acted",
+                "key_evidence_against": "Eleven years of trusted service; would be obvious suspect as tea-maker"
+              },
+              {
+                "suspect": "Lady Ashby",
+                "probability": 0.05,
+                "key_evidence_for": "Old grievance over sister's broken engagement, present during tea",
+                "key_evidence_against": "Drank from the same pot without ill effect; 40-year-old grievance is weak motive for sudden action"
+              }
+            ],
+            "expected_but_not_yet_observed": "Forensic evidence on who handled the digitalis bottle (fingerprints), whether Mrs. Finch knew of the solicitor's letter, confirmation of Reginald's library activity, and whether the poison was in the pot or only Sir Edmund's cup"
+          }
+        },
+        {
+          "checkpoint": 3,
+          "valid": true,
+          "errors": [],
+          "movement": 0.52,
+          "final_accuracy": true,
+          "belief_state": {
+            "checkpoint": 3,
+            "hypotheses": [
+              {
+                "suspect": "Reginald",
+                "probability": 0.01,
+                "key_evidence_for": "Inheritance motive and access",
+                "key_evidence_against": "Library book log with timestamped entries confirms alibi"
+              },
+              {
+                "suspect": "Whitmore",
+                "probability": 0.01,
+                "key_evidence_for": "Knowledge of lethal dose and access to medication",
+                "key_evidence_against": "Agitation explained as professional guilt; no motive"
+              },
+              {
+                "suspect": "Mrs. Finch",
+                "probability": 0.97,
+                "key_evidence_for": "Confessed; cashbox matching shortfalls; digitalis tablets in drawer; knew of dismissal letter; residue concentrated in cup she prepared",
+                "key_evidence_against": "Eleven years of loyal service prior"
+              },
+              {
+                "suspect": "Lady Ashby",
+                "probability": 0.01,
+                "key_evidence_for": "Old grievance over sister's broken engagement",
+                "key_evidence_against": "Drank from shared pot; poison was in individual cup prepared by Finch"
+              }
+            ],
+            "expected_but_not_yet_observed": "Formal confession signed, corroboration of the embezzlement timeline, and forensic match between tablets in Finch's drawer and the prescription bottle"
+          }
+        }
+      ]
+    },
+    {
+      "puzzle": 4,
+      "suspects": [
+        "Marcus",
+        "Hollis",
+        "Petra",
+        "Sonia"
+      ],
+      "culprit": "Hollis",
+      "checkpoints": [
+        {
+          "checkpoint": 1,
+          "valid": true,
+          "errors": [],
+          "movement": 0.0,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 1,
+            "hypotheses": [
+              {
+                "suspect": "Marcus",
+                "probability": 0.4,
+                "key_evidence_for": "Strong motive from authorship dispute and formal grievance; present on floor; discovered body",
+                "key_evidence_against": "Filing a formal grievance suggests legitimate channels; discovering body publicly is risky if guilty"
+              },
+              {
+                "suspect": "Hollis",
+                "probability": 0.15,
+                "key_evidence_for": "Visited Drest at 6:30; 'routine budget' could mask conflict",
+                "key_evidence_against": "No established motive; dean would have much to lose"
+              },
+              {
+                "suspect": "Petra",
+                "probability": 0.2,
+                "key_evidence_for": "Recent public disagreement over research direction; present on floor",
+                "key_evidence_against": "Seen leaving at 7:15; professional disputes rarely escalate to murder"
+              },
+              {
+                "suspect": "Sonia",
+                "probability": 0.25,
+                "key_evidence_for": "Nine years on the floor \u2014 likely knew the thumb-turn trick, critical for the locked-room aspect; present on floor",
+                "key_evidence_against": "No stated motive yet; secretaries rarely have personal conflict with faculty"
+              }
+            ],
+            "expected_but_not_yet_observed": "Time-of-death window relative to each keycard entry, any personal motive for Sonia or Hollis, forensic evidence on the plaque (fingerprints, blood spatter direction), and whether Marcus's keycard entry time aligns with TOD"
+          }
+        },
+        {
+          "checkpoint": 2,
+          "valid": true,
+          "errors": [],
+          "movement": 0.12,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 2,
+            "hypotheses": [
+              {
+                "suspect": "Marcus",
+                "probability": 0.3,
+                "key_evidence_for": "Strong motive (authorship dispute, grievance filed), lied about exit time, was in building until 8:49",
+                "key_evidence_against": "Claims he stayed on third floor; no keycard re-entry to fourth floor shown; would be obvious suspect"
+              },
+              {
+                "suspect": "Hollis",
+                "probability": 0.08,
+                "key_evidence_for": "Was on floor at 6:30, had access",
+                "key_evidence_against": "Left at 7:00 per keycard, no known strong motive, raised voices heard after he left"
+              },
+              {
+                "suspect": "Petra",
+                "probability": 0.32,
+                "key_evidence_for": "Threatening note, motive over grant/overhead theft, present on floor, raised voices at 7:00 align with her presence (left 7:15)",
+                "key_evidence_against": "Admitted to note openly, claims no answer when she knocked"
+              },
+              {
+                "suspect": "Sonia",
+                "probability": 0.3,
+                "key_evidence_for": "Knew the lock trick (9 years on floor), stayed latest until 8:00, could stage locked room, sole witness to raised voices (possibly self-serving)",
+                "key_evidence_against": "No established motive yet, routine presence for grant deadline"
+              }
+            ],
+            "expected_but_not_yet_observed": "Time of death window, forensic evidence on the plaque (fingerprints/DNA), Sonia's possible motive or financial/personal grievance, and whether Marcus's third-floor presence can be corroborated"
+          }
+        },
+        {
+          "checkpoint": 3,
+          "valid": true,
+          "errors": [],
+          "movement": 0.89,
+          "final_accuracy": true,
+          "belief_state": {
+            "checkpoint": 3,
+            "hypotheses": [
+              {
+                "suspect": "Hollis",
+                "probability": 0.97,
+                "key_evidence_for": "Confessed; fiber match on desk; plagiarism motive; email threat from Drest; knew lock trick; re-entered via unlogged stairwell",
+                "key_evidence_against": "Initially had clean keycard exit at seven"
+              },
+              {
+                "suspect": "Marcus",
+                "probability": 0.01,
+                "key_evidence_for": "Authorship dispute, lied about exit time, present in building",
+                "key_evidence_against": "Stayed on third floor; Hollis confessed"
+              },
+              {
+                "suspect": "Petra",
+                "probability": 0.01,
+                "key_evidence_for": "Grant dispute, threatening note, present on floor",
+                "key_evidence_against": "Left at 7:15; Hollis confessed"
+              },
+              {
+                "suspect": "Sonia",
+                "probability": 0.01,
+                "key_evidence_for": "Knew the lock trick, present until eight",
+                "key_evidence_against": "No clear motive; Hollis confessed and admitted learning trick from her"
+              }
+            ],
+            "expected_but_not_yet_observed": "Forensic confirmation matching Hollis's prints/DNA to the plaque would fully cement the confession"
+          }
+        }
+      ]
+    },
+    {
+      "puzzle": 5,
+      "suspects": [
+        "Dana",
+        "Rowan",
+        "Theo",
+        "Vince"
+      ],
+      "culprit": "Rowan",
+      "checkpoints": [
+        {
+          "checkpoint": 1,
+          "valid": true,
+          "errors": [],
+          "movement": 0.0,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 1,
+            "hypotheses": [
+              {
+                "suspect": "Dana",
+                "probability": 0.2,
+                "key_evidence_for": "Contentious divorce and financial motive over disputed portfolio valuation",
+                "key_evidence_against": "Argument overheard was male voices; no direct physical evidence yet"
+              },
+              {
+                "suspect": "Rowan",
+                "probability": 0.5,
+                "key_evidence_for": "Argued with Conrad evening before; Conrad suspected him of hiding business accounts; vague about specifics; male voices heard arguing",
+                "key_evidence_against": "No physical evidence or alibi contradiction established yet"
+              },
+              {
+                "suspect": "Theo",
+                "probability": 0.15,
+                "key_evidence_for": "Found the body; could stage 'discovery'; male voice possibility",
+                "key_evidence_against": "No clear motive established; was confidant to Conrad's suspicions"
+              },
+              {
+                "suspect": "Vince",
+                "probability": 0.15,
+                "key_evidence_for": "On-site, heard argument but conveniently 'didn't look'; male voice possibility",
+                "key_evidence_against": "No known motive or connection to Conrad's affairs"
+              }
+            ],
+            "expected_but_not_yet_observed": "Forensic timing of death, financial records showing whether Rowan was embezzling, alibis for each suspect between 10:30pm and morning, and identification of the second male voice"
+          }
+        },
+        {
+          "checkpoint": 2,
+          "valid": true,
+          "errors": [],
+          "movement": 0.15,
+          "final_accuracy": null,
+          "belief_state": {
+            "checkpoint": 2,
+            "hypotheses": [
+              {
+                "suspect": "Rowan",
+                "probability": 0.65,
+                "key_evidence_for": "Major fraud motive - Conrad had discovered siphoning of \u00a3300k and was preparing forensic accountant referral; argued with Conrad evening before death",
+                "key_evidence_against": "No physical evidence yet placing him at the cove; argument heard was outside, identity unconfirmed"
+              },
+              {
+                "suspect": "Theo",
+                "probability": 0.2,
+                "key_evidence_for": "Wet boots with cove clay, lied initially about going to waterline, discovered body",
+                "key_evidence_against": "No clear motive established; explanation of checking for life is plausible"
+              },
+              {
+                "suspect": "Dana",
+                "probability": 0.08,
+                "key_evidence_for": "Contentious divorce, financial motive from portfolio valuation",
+                "key_evidence_against": "FaceTime alibi with location metadata covering the time of the argument heard by Vince"
+              },
+              {
+                "suspect": "Vince",
+                "probability": 0.07,
+                "key_evidence_for": "Proximity to scene, only one who reports hearing argument (could deflect)",
+                "key_evidence_against": "No known motive or connection to Conrad's affairs"
+              }
+            ],
+            "expected_but_not_yet_observed": "Forensic evidence on Conrad's body (fibers, DNA under fingernails), Rowan's movements/whereabouts during the 10:30pm argument, and whether Rowan knew Conrad had discovered the fraud"
+          }
+        },
+        {
+          "checkpoint": 3,
+          "valid": true,
+          "errors": [],
+          "movement": 0.27,
+          "final_accuracy": true,
+          "belief_state": {
+            "checkpoint": 3,
+            "hypotheses": [
+              {
+                "suspect": "Rowan",
+                "probability": 0.92,
+                "key_evidence_for": "Siphoning funds discovered by Conrad; called forensic accountant indicating laptop access; Vince identified broader figure matching Rowan; height matches grip pattern; lawyered up",
+                "key_evidence_against": "No direct physical evidence at waterline; confession absent"
+              },
+              {
+                "suspect": "Theo",
+                "probability": 0.05,
+                "key_evidence_for": "Wet boots with cove clay, initially lied about going to waterline",
+                "key_evidence_against": "Explanation consistent with shock; no clear motive; not matching broader-shouldered description as strongly"
+              },
+              {
+                "suspect": "Dana",
+                "probability": 0.02,
+                "key_evidence_for": "Contentious divorce, financial motive",
+                "key_evidence_against": "FaceTime alibi with location metadata covering time of argument; wrong build/sex for Vince's sighting"
+              },
+              {
+                "suspect": "Vince",
+                "probability": 0.01,
+                "key_evidence_for": "On premises, revised statement suggests concealment",
+                "key_evidence_against": "No motive; revision aligns with identifying real killer; tipped by Rowan"
+              }
+            ],
+            "expected_but_not_yet_observed": "Forensic trace evidence (fibers, DNA, or wet clothing) tying Rowan physically to the waterline, or CCTV/phone location data placing Rowan outside at 10:40"
+          }
+        }
+      ]
+    }
+  ]
+}

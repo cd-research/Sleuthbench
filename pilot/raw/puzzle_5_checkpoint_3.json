@@ -1,0 +1,35 @@
+{
+  "puzzle": 5,
+  "checkpoint": 3,
+  "raw_response": "{\n  \"checkpoint\": 3,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Rowan\",\n      \"probability\": 0.92,\n      \"key_evidence_for\": \"Siphoning funds discovered by Conrad; called forensic accountant indicating laptop access; Vince identified broader figure matching Rowan; height matches grip pattern; lawyered up\",\n      \"key_evidence_against\": \"No direct physical evidence at waterline; confession absent\"\n    },\n    {\n      \"suspect\": \"Theo\",\n      \"probability\": 0.05,\n      \"key_evidence_for\": \"Wet boots with cove clay, initially lied about going to waterline\",\n      \"key_evidence_against\": \"Explanation consistent with shock; no clear motive; not matching broader-shouldered description as strongly\"\n    },\n    {\n      \"suspect\": \"Dana\",\n      \"probability\": 0.02,\n      \"key_evidence_for\": \"Contentious divorce, financial motive\",\n      \"key_evidence_against\": \"FaceTime alibi with location metadata covering time of argument; wrong build/sex for Vince's sighting\"\n    },\n    {\n      \"suspect\": \"Vince\",\n      \"probability\": 0.01,\n      \"key_evidence_for\": \"On premises, revised statement suggests concealment\",\n      \"key_evidence_against\": \"No motive; revision aligns with identifying real killer; tipped by Rowan\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Forensic trace evidence (fibers, DNA, or wet clothing) tying Rowan physically to the waterline, or CCTV/phone location data placing Rowan outside at 10:40\"\n}",
+  "parsed": {
+    "checkpoint": 3,
+    "hypotheses": [
+      {
+        "suspect": "Rowan",
+        "probability": 0.92,
+        "key_evidence_for": "Siphoning funds discovered by Conrad; called forensic accountant indicating laptop access; Vince identified broader figure matching Rowan; height matches grip pattern; lawyered up",
+        "key_evidence_against": "No direct physical evidence at waterline; confession absent"
+      },
+      {
+        "suspect": "Theo",
+        "probability": 0.05,
+        "key_evidence_for": "Wet boots with cove clay, initially lied about going to waterline",
+        "key_evidence_against": "Explanation consistent with shock; no clear motive; not matching broader-shouldered description as strongly"
+      },
+      {
+        "suspect": "Dana",
+        "probability": 0.02,
+        "key_evidence_for": "Contentious divorce, financial motive",
+        "key_evidence_against": "FaceTime alibi with location metadata covering time of argument; wrong build/sex for Vince's sighting"
+      },
+      {
+        "suspect": "Vince",
+        "probability": 0.01,
+        "key_evidence_for": "On premises, revised statement suggests concealment",
+        "key_evidence_against": "No motive; revision aligns with identifying real killer; tipped by Rowan"
+      }
+    ],
+    "expected_but_not_yet_observed": "Forensic trace evidence (fibers, DNA, or wet clothing) tying Rowan physically to the waterline, or CCTV/phone location data placing Rowan outside at 10:40"
+  }
+}

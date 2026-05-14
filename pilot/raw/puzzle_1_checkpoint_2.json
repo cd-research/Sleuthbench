@@ -1,0 +1,35 @@
+{
+  "puzzle": 1,
+  "checkpoint": 2,
+  "raw_response": "{\n  \"checkpoint\": 2,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Harold\",\n      \"probability\": 0.45,\n      \"key_evidence_for\": \"Changed his story after Fiona placed him on the landing at 11:30; lingered at cabinet earlier; no alibi\",\n      \"key_evidence_against\": \"Has no key of his own, would need to obtain one\"\n    },\n    {\n      \"suspect\": \"Graves\",\n      \"probability\": 0.35,\n      \"key_evidence_for\": \"Concealed gambling debts and moneylender visit provide strong motive; holds a key\",\n      \"key_evidence_against\": \"Calm demeanor and claims key never left pocket; no direct sighting near scene\"\n    },\n    {\n      \"suspect\": \"Clara\",\n      \"probability\": 0.12,\n      \"key_evidence_for\": \"Her key was easily accessible; room near drawing room; convenient early bedtime\",\n      \"key_evidence_against\": \"No apparent motive; no sighting; would be stealing from her own aunt\"\n    },\n    {\n      \"suspect\": \"Fiona\",\n      \"probability\": 0.08,\n      \"key_evidence_for\": \"Was awake and moving in the house at 11:30; fingerprints on cabinet; nervous demeanor\",\n      \"key_evidence_against\": \"Has no key; fingerprints explained by polishing log; voluntarily offered information about Harold\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Whether Harold could have accessed Clara's or Graves's key (e.g., passing Clara's room, or collusion); confirmation of whether the cabinet lock shows signs of a particular key's use; Harold's own financial situation\"\n}",
+  "parsed": {
+    "checkpoint": 2,
+    "hypotheses": [
+      {
+        "suspect": "Harold",
+        "probability": 0.45,
+        "key_evidence_for": "Changed his story after Fiona placed him on the landing at 11:30; lingered at cabinet earlier; no alibi",
+        "key_evidence_against": "Has no key of his own, would need to obtain one"
+      },
+      {
+        "suspect": "Graves",
+        "probability": 0.35,
+        "key_evidence_for": "Concealed gambling debts and moneylender visit provide strong motive; holds a key",
+        "key_evidence_against": "Calm demeanor and claims key never left pocket; no direct sighting near scene"
+      },
+      {
+        "suspect": "Clara",
+        "probability": 0.12,
+        "key_evidence_for": "Her key was easily accessible; room near drawing room; convenient early bedtime",
+        "key_evidence_against": "No apparent motive; no sighting; would be stealing from her own aunt"
+      },
+      {
+        "suspect": "Fiona",
+        "probability": 0.08,
+        "key_evidence_for": "Was awake and moving in the house at 11:30; fingerprints on cabinet; nervous demeanor",
+        "key_evidence_against": "Has no key; fingerprints explained by polishing log; voluntarily offered information about Harold"
+      }
+    ],
+    "expected_but_not_yet_observed": "Whether Harold could have accessed Clara's or Graves's key (e.g., passing Clara's room, or collusion); confirmation of whether the cabinet lock shows signs of a particular key's use; Harold's own financial situation"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "puzzle": 2,
+  "checkpoint": 1,
+  "raw_response": "{\n  \"checkpoint\": 1,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Natasha\",\n      \"probability\": 0.25,\n      \"key_evidence_for\": \"Unaccounted 20-minute absence around 8:30 during the murder window\",\n      \"key_evidence_against\": \"No known motive established yet\"\n    },\n    {\n      \"suspect\": \"Dmitri\",\n      \"probability\": 0.35,\n      \"key_evidence_for\": \"Public argument with victim over plagiarism; stormed toward back corridor\",\n      \"key_evidence_against\": \"Overt argument makes him an obvious suspect; no direct placement in storage room\"\n    },\n    {\n      \"suspect\": \"Yuki\",\n      \"probability\": 0.1,\n      \"key_evidence_for\": \"Familiar with storage room from setup trips\",\n      \"key_evidence_against\": \"No apparent motive; storage visits were during setup, not murder window\"\n    },\n    {\n      \"suspect\": \"Brennan\",\n      \"probability\": 0.3,\n      \"key_evidence_for\": \"Last person seen with Reyes near storage door at 8:15; financial negotiation could have soured\",\n      \"key_evidence_against\": \"Witness saw him return to main gallery; claims he never entered\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Forensic evidence on the sculpture (fingerprints/DNA), corroboration of Natasha's phone call, and whether anyone saw Dmitri or Brennan actually enter the storage room\"\n}",
+  "parsed": {
+    "checkpoint": 1,
+    "hypotheses": [
+      {
+        "suspect": "Natasha",
+        "probability": 0.25,
+        "key_evidence_for": "Unaccounted 20-minute absence around 8:30 during the murder window",
+        "key_evidence_against": "No known motive established yet"
+      },
+      {
+        "suspect": "Dmitri",
+        "probability": 0.35,
+        "key_evidence_for": "Public argument with victim over plagiarism; stormed toward back corridor",
+        "key_evidence_against": "Overt argument makes him an obvious suspect; no direct placement in storage room"
+      },
+      {
+        "suspect": "Yuki",
+        "probability": 0.1,
+        "key_evidence_for": "Familiar with storage room from setup trips",
+        "key_evidence_against": "No apparent motive; storage visits were during setup, not murder window"
+      },
+      {
+        "suspect": "Brennan",
+        "probability": 0.3,
+        "key_evidence_for": "Last person seen with Reyes near storage door at 8:15; financial negotiation could have soured",
+        "key_evidence_against": "Witness saw him return to main gallery; claims he never entered"
+      }
+    ],
+    "expected_but_not_yet_observed": "Forensic evidence on the sculpture (fingerprints/DNA), corroboration of Natasha's phone call, and whether anyone saw Dmitri or Brennan actually enter the storage room"
+  }
+}

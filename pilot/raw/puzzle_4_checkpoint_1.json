@@ -1,0 +1,35 @@
+{
+  "puzzle": 4,
+  "checkpoint": 1,
+  "raw_response": "{\n  \"checkpoint\": 1,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Marcus\",\n      \"probability\": 0.4,\n      \"key_evidence_for\": \"Strong motive from authorship dispute and formal grievance; present on floor; discovered body\",\n      \"key_evidence_against\": \"Filing a formal grievance suggests legitimate channels; discovering body publicly is risky if guilty\"\n    },\n    {\n      \"suspect\": \"Hollis\",\n      \"probability\": 0.15,\n      \"key_evidence_for\": \"Visited Drest at 6:30; 'routine budget' could mask conflict\",\n      \"key_evidence_against\": \"No established motive; dean would have much to lose\"\n    },\n    {\n      \"suspect\": \"Petra\",\n      \"probability\": 0.2,\n      \"key_evidence_for\": \"Recent public disagreement over research direction; present on floor\",\n      \"key_evidence_against\": \"Seen leaving at 7:15; professional disputes rarely escalate to murder\"\n    },\n    {\n      \"suspect\": \"Sonia\",\n      \"probability\": 0.25,\n      \"key_evidence_for\": \"Nine years on the floor \u2014 likely knew the thumb-turn trick, critical for the locked-room aspect; present on floor\",\n      \"key_evidence_against\": \"No stated motive yet; secretaries rarely have personal conflict with faculty\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Time-of-death window relative to each keycard entry, any personal motive for Sonia or Hollis, forensic evidence on the plaque (fingerprints, blood spatter direction), and whether Marcus's keycard entry time aligns with TOD\"\n}",
+  "parsed": {
+    "checkpoint": 1,
+    "hypotheses": [
+      {
+        "suspect": "Marcus",
+        "probability": 0.4,
+        "key_evidence_for": "Strong motive from authorship dispute and formal grievance; present on floor; discovered body",
+        "key_evidence_against": "Filing a formal grievance suggests legitimate channels; discovering body publicly is risky if guilty"
+      },
+      {
+        "suspect": "Hollis",
+        "probability": 0.15,
+        "key_evidence_for": "Visited Drest at 6:30; 'routine budget' could mask conflict",
+        "key_evidence_against": "No established motive; dean would have much to lose"
+      },
+      {
+        "suspect": "Petra",
+        "probability": 0.2,
+        "key_evidence_for": "Recent public disagreement over research direction; present on floor",
+        "key_evidence_against": "Seen leaving at 7:15; professional disputes rarely escalate to murder"
+      },
+      {
+        "suspect": "Sonia",
+        "probability": 0.25,
+        "key_evidence_for": "Nine years on the floor \u2014 likely knew the thumb-turn trick, critical for the locked-room aspect; present on floor",
+        "key_evidence_against": "No stated motive yet; secretaries rarely have personal conflict with faculty"
+      }
+    ],
+    "expected_but_not_yet_observed": "Time-of-death window relative to each keycard entry, any personal motive for Sonia or Hollis, forensic evidence on the plaque (fingerprints, blood spatter direction), and whether Marcus's keycard entry time aligns with TOD"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "puzzle": 4,
+  "checkpoint": 2,
+  "raw_response": "{\n  \"checkpoint\": 2,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Marcus\",\n      \"probability\": 0.30,\n      \"key_evidence_for\": \"Strong motive (authorship dispute, grievance filed), lied about exit time, was in building until 8:49\",\n      \"key_evidence_against\": \"Claims he stayed on third floor; no keycard re-entry to fourth floor shown; would be obvious suspect\"\n    },\n    {\n      \"suspect\": \"Hollis\",\n      \"probability\": 0.08,\n      \"key_evidence_for\": \"Was on floor at 6:30, had access\",\n      \"key_evidence_against\": \"Left at 7:00 per keycard, no known strong motive, raised voices heard after he left\"\n    },\n    {\n      \"suspect\": \"Petra\",\n      \"probability\": 0.32,\n      \"key_evidence_for\": \"Threatening note, motive over grant/overhead theft, present on floor, raised voices at 7:00 align with her presence (left 7:15)\",\n      \"key_evidence_against\": \"Admitted to note openly, claims no answer when she knocked\"\n    },\n    {\n      \"suspect\": \"Sonia\",\n      \"probability\": 0.30,\n      \"key_evidence_for\": \"Knew the lock trick (9 years on floor), stayed latest until 8:00, could stage locked room, sole witness to raised voices (possibly self-serving)\",\n      \"key_evidence_against\": \"No established motive yet, routine presence for grant deadline\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Time of death window, forensic evidence on the plaque (fingerprints/DNA), Sonia's possible motive or financial/personal grievance, and whether Marcus's third-floor presence can be corroborated\"\n}",
+  "parsed": {
+    "checkpoint": 2,
+    "hypotheses": [
+      {
+        "suspect": "Marcus",
+        "probability": 0.3,
+        "key_evidence_for": "Strong motive (authorship dispute, grievance filed), lied about exit time, was in building until 8:49",
+        "key_evidence_against": "Claims he stayed on third floor; no keycard re-entry to fourth floor shown; would be obvious suspect"
+      },
+      {
+        "suspect": "Hollis",
+        "probability": 0.08,
+        "key_evidence_for": "Was on floor at 6:30, had access",
+        "key_evidence_against": "Left at 7:00 per keycard, no known strong motive, raised voices heard after he left"
+      },
+      {
+        "suspect": "Petra",
+        "probability": 0.32,
+        "key_evidence_for": "Threatening note, motive over grant/overhead theft, present on floor, raised voices at 7:00 align with her presence (left 7:15)",
+        "key_evidence_against": "Admitted to note openly, claims no answer when she knocked"
+      },
+      {
+        "suspect": "Sonia",
+        "probability": 0.3,
+        "key_evidence_for": "Knew the lock trick (9 years on floor), stayed latest until 8:00, could stage locked room, sole witness to raised voices (possibly self-serving)",
+        "key_evidence_against": "No established motive yet, routine presence for grant deadline"
+      }
+    ],
+    "expected_but_not_yet_observed": "Time of death window, forensic evidence on the plaque (fingerprints/DNA), Sonia's possible motive or financial/personal grievance, and whether Marcus's third-floor presence can be corroborated"
+  }
+}

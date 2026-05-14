@@ -1,0 +1,35 @@
+{
+  "puzzle": 2,
+  "checkpoint": 3,
+  "raw_response": "{\n  \"checkpoint\": 3,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Natasha\",\n      \"probability\": 0.97,\n      \"key_evidence_for\": \"Confessed; palm print on weapon with gripping pigment transfer; financial motive; unverifiable alibi during attack window\",\n      \"key_evidence_against\": \"Could have handled sculpture earlier legitimately, but confession overrides\"\n    },\n    {\n      \"suspect\": \"Dmitri\",\n      \"probability\": 0.005,\n      \"key_evidence_for\": \"Public argument with victim; stormed toward back corridor\",\n      \"key_evidence_against\": \"Intern confirmed he was in coat check arguing during the attack window\"\n    },\n    {\n      \"suspect\": \"Yuki\",\n      \"probability\": 0.02,\n      \"key_evidence_for\": \"Lipstick-marked flute in storage room; admitted hidden third visit around 8:20; concealed her presence\",\n      \"key_evidence_against\": \"Narrative says she found body already dead; no motive; behavior consistent with panic not guilt\"\n    },\n    {\n      \"suspect\": \"Brennan\",\n      \"probability\": 0.005,\n      \"key_evidence_for\": \"Last seen with Reyes near storage door at 8:15\",\n      \"key_evidence_against\": \"Drifted back to main gallery; no motive given active negotiations; conversation corroborated\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Forensic confirmation of Natasha's confession details (e.g., trace evidence on her clothing, timeline reconciliation with the 8:30 window) would further solidify the case\"\n}",
+  "parsed": {
+    "checkpoint": 3,
+    "hypotheses": [
+      {
+        "suspect": "Natasha",
+        "probability": 0.97,
+        "key_evidence_for": "Confessed; palm print on weapon with gripping pigment transfer; financial motive; unverifiable alibi during attack window",
+        "key_evidence_against": "Could have handled sculpture earlier legitimately, but confession overrides"
+      },
+      {
+        "suspect": "Dmitri",
+        "probability": 0.005,
+        "key_evidence_for": "Public argument with victim; stormed toward back corridor",
+        "key_evidence_against": "Intern confirmed he was in coat check arguing during the attack window"
+      },
+      {
+        "suspect": "Yuki",
+        "probability": 0.02,
+        "key_evidence_for": "Lipstick-marked flute in storage room; admitted hidden third visit around 8:20; concealed her presence",
+        "key_evidence_against": "Narrative says she found body already dead; no motive; behavior consistent with panic not guilt"
+      },
+      {
+        "suspect": "Brennan",
+        "probability": 0.005,
+        "key_evidence_for": "Last seen with Reyes near storage door at 8:15",
+        "key_evidence_against": "Drifted back to main gallery; no motive given active negotiations; conversation corroborated"
+      }
+    ],
+    "expected_but_not_yet_observed": "Forensic confirmation of Natasha's confession details (e.g., trace evidence on her clothing, timeline reconciliation with the 8:30 window) would further solidify the case"
+  }
+}

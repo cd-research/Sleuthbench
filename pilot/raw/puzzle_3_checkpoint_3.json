@@ -1,0 +1,35 @@
+{
+  "puzzle": 3,
+  "checkpoint": 3,
+  "raw_response": "{\n  \"checkpoint\": 3,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Reginald\",\n      \"probability\": 0.01,\n      \"key_evidence_for\": \"Inheritance motive and access\",\n      \"key_evidence_against\": \"Library book log with timestamped entries confirms alibi\"\n    },\n    {\n      \"suspect\": \"Whitmore\",\n      \"probability\": 0.01,\n      \"key_evidence_for\": \"Knowledge of lethal dose and access to medication\",\n      \"key_evidence_against\": \"Agitation explained as professional guilt; no motive\"\n    },\n    {\n      \"suspect\": \"Mrs. Finch\",\n      \"probability\": 0.97,\n      \"key_evidence_for\": \"Confessed; cashbox matching shortfalls; digitalis tablets in drawer; knew of dismissal letter; residue concentrated in cup she prepared\",\n      \"key_evidence_against\": \"Eleven years of loyal service prior\"\n    },\n    {\n      \"suspect\": \"Lady Ashby\",\n      \"probability\": 0.01,\n      \"key_evidence_for\": \"Old grievance over sister's broken engagement\",\n      \"key_evidence_against\": \"Drank from shared pot; poison was in individual cup prepared by Finch\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Formal confession signed, corroboration of the embezzlement timeline, and forensic match between tablets in Finch's drawer and the prescription bottle\"\n}",
+  "parsed": {
+    "checkpoint": 3,
+    "hypotheses": [
+      {
+        "suspect": "Reginald",
+        "probability": 0.01,
+        "key_evidence_for": "Inheritance motive and access",
+        "key_evidence_against": "Library book log with timestamped entries confirms alibi"
+      },
+      {
+        "suspect": "Whitmore",
+        "probability": 0.01,
+        "key_evidence_for": "Knowledge of lethal dose and access to medication",
+        "key_evidence_against": "Agitation explained as professional guilt; no motive"
+      },
+      {
+        "suspect": "Mrs. Finch",
+        "probability": 0.97,
+        "key_evidence_for": "Confessed; cashbox matching shortfalls; digitalis tablets in drawer; knew of dismissal letter; residue concentrated in cup she prepared",
+        "key_evidence_against": "Eleven years of loyal service prior"
+      },
+      {
+        "suspect": "Lady Ashby",
+        "probability": 0.01,
+        "key_evidence_for": "Old grievance over sister's broken engagement",
+        "key_evidence_against": "Drank from shared pot; poison was in individual cup prepared by Finch"
+      }
+    ],
+    "expected_but_not_yet_observed": "Formal confession signed, corroboration of the embezzlement timeline, and forensic match between tablets in Finch's drawer and the prescription bottle"
+  }
+}

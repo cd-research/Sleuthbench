@@ -1,0 +1,35 @@
+{
+  "puzzle": 3,
+  "checkpoint": 2,
+  "raw_response": "{\n  \"checkpoint\": 2,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Reginald\",\n      \"probability\": 0.35,\n      \"key_evidence_for\": \"Strong inheritance motive, full access to manor and medicine cabinet, unverified alibi during critical window\",\n      \"key_evidence_against\": \"No direct evidence linking him to the tea or tablets; motive alone is circumstantial\"\n    },\n    {\n      \"suspect\": \"Whitmore\",\n      \"probability\": 0.15,\n      \"key_evidence_for\": \"Expert knowledge of digitalis, alone with Sir Edmund that morning, had access to the prescription bottle\",\n      \"key_evidence_against\": \"No apparent motive; cooperative; would be primary suspect by expertise alone\"\n    },\n    {\n      \"suspect\": \"Mrs. Finch\",\n      \"probability\": 0.45,\n      \"key_evidence_for\": \"Prepared and served the tea, threatened with dismissal over \u00a32000 embezzlement, 18 months of shortfalls gives strong motive to silence Sir Edmund before solicitor acted\",\n      \"key_evidence_against\": \"Eleven years of trusted service; would be obvious suspect as tea-maker\"\n    },\n    {\n      \"suspect\": \"Lady Ashby\",\n      \"probability\": 0.05,\n      \"key_evidence_for\": \"Old grievance over sister's broken engagement, present during tea\",\n      \"key_evidence_against\": \"Drank from the same pot without ill effect; 40-year-old grievance is weak motive for sudden action\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Forensic evidence on who handled the digitalis bottle (fingerprints), whether Mrs. Finch knew of the solicitor's letter, confirmation of Reginald's library activity, and whether the poison was in the pot or only Sir Edmund's cup\"\n}",
+  "parsed": {
+    "checkpoint": 2,
+    "hypotheses": [
+      {
+        "suspect": "Reginald",
+        "probability": 0.35,
+        "key_evidence_for": "Strong inheritance motive, full access to manor and medicine cabinet, unverified alibi during critical window",
+        "key_evidence_against": "No direct evidence linking him to the tea or tablets; motive alone is circumstantial"
+      },
+      {
+        "suspect": "Whitmore",
+        "probability": 0.15,
+        "key_evidence_for": "Expert knowledge of digitalis, alone with Sir Edmund that morning, had access to the prescription bottle",
+        "key_evidence_against": "No apparent motive; cooperative; would be primary suspect by expertise alone"
+      },
+      {
+        "suspect": "Mrs. Finch",
+        "probability": 0.45,
+        "key_evidence_for": "Prepared and served the tea, threatened with dismissal over \u00a32000 embezzlement, 18 months of shortfalls gives strong motive to silence Sir Edmund before solicitor acted",
+        "key_evidence_against": "Eleven years of trusted service; would be obvious suspect as tea-maker"
+      },
+      {
+        "suspect": "Lady Ashby",
+        "probability": 0.05,
+        "key_evidence_for": "Old grievance over sister's broken engagement, present during tea",
+        "key_evidence_against": "Drank from the same pot without ill effect; 40-year-old grievance is weak motive for sudden action"
+      }
+    ],
+    "expected_but_not_yet_observed": "Forensic evidence on who handled the digitalis bottle (fingerprints), whether Mrs. Finch knew of the solicitor's letter, confirmation of Reginald's library activity, and whether the poison was in the pot or only Sir Edmund's cup"
+  }
+}

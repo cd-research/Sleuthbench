@@ -1,0 +1,35 @@
+{
+  "puzzle": 2,
+  "checkpoint": 2,
+  "raw_response": "{\n  \"checkpoint\": 2,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Natasha\",\n      \"probability\": 0.55,\n      \"key_evidence_for\": \"Strong financial motive; Reyes about to expose her fraud; unverified 20-minute absence at 8:30 matches time of death window\",\n      \"key_evidence_against\": \"No physical evidence placing her in storage room; alibi unverified but not disproven\"\n    },\n    {\n      \"suspect\": \"Dmitri\",\n      \"probability\": 0.05,\n      \"key_evidence_for\": \"Public argument with victim, stormed toward back corridor\",\n      \"key_evidence_against\": \"Credible intern alibi covering the relevant window\"\n    },\n    {\n      \"suspect\": \"Yuki\",\n      \"probability\": 0.25,\n      \"key_evidence_for\": \"Coral lipstick flute hidden in storage room; admitted secret 8:20 visit; concealed it initially\",\n      \"key_evidence_against\": \"No clear motive established; her admission seems candid\"\n    },\n    {\n      \"suspect\": \"Brennan\",\n      \"probability\": 0.15,\n      \"key_evidence_for\": \"Last seen with Reyes at storage room door at 8:15; negotiating large purchase that could go sour\",\n      \"key_evidence_against\": \"Witness saw him return to main gallery; no clear motive for violence\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Forensic evidence on the bronze sculpture (fingerprints/DNA), corroboration of Natasha's call, and whether anyone saw Natasha near the back corridor around 8:30\"\n}",
+  "parsed": {
+    "checkpoint": 2,
+    "hypotheses": [
+      {
+        "suspect": "Natasha",
+        "probability": 0.55,
+        "key_evidence_for": "Strong financial motive; Reyes about to expose her fraud; unverified 20-minute absence at 8:30 matches time of death window",
+        "key_evidence_against": "No physical evidence placing her in storage room; alibi unverified but not disproven"
+      },
+      {
+        "suspect": "Dmitri",
+        "probability": 0.05,
+        "key_evidence_for": "Public argument with victim, stormed toward back corridor",
+        "key_evidence_against": "Credible intern alibi covering the relevant window"
+      },
+      {
+        "suspect": "Yuki",
+        "probability": 0.25,
+        "key_evidence_for": "Coral lipstick flute hidden in storage room; admitted secret 8:20 visit; concealed it initially",
+        "key_evidence_against": "No clear motive established; her admission seems candid"
+      },
+      {
+        "suspect": "Brennan",
+        "probability": 0.15,
+        "key_evidence_for": "Last seen with Reyes at storage room door at 8:15; negotiating large purchase that could go sour",
+        "key_evidence_against": "Witness saw him return to main gallery; no clear motive for violence"
+      }
+    ],
+    "expected_but_not_yet_observed": "Forensic evidence on the bronze sculpture (fingerprints/DNA), corroboration of Natasha's call, and whether anyone saw Natasha near the back corridor around 8:30"
+  }
+}

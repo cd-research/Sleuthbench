@@ -1,0 +1,35 @@
+{
+  "puzzle": 4,
+  "checkpoint": 3,
+  "raw_response": "{\n  \"checkpoint\": 3,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Hollis\",\n      \"probability\": 0.97,\n      \"key_evidence_for\": \"Confessed; fiber match on desk; plagiarism motive; email threat from Drest; knew lock trick; re-entered via unlogged stairwell\",\n      \"key_evidence_against\": \"Initially had clean keycard exit at seven\"\n    },\n    {\n      \"suspect\": \"Marcus\",\n      \"probability\": 0.01,\n      \"key_evidence_for\": \"Authorship dispute, lied about exit time, present in building\",\n      \"key_evidence_against\": \"Stayed on third floor; Hollis confessed\"\n    },\n    {\n      \"suspect\": \"Petra\",\n      \"probability\": 0.01,\n      \"key_evidence_for\": \"Grant dispute, threatening note, present on floor\",\n      \"key_evidence_against\": \"Left at 7:15; Hollis confessed\"\n    },\n    {\n      \"suspect\": \"Sonia\",\n      \"probability\": 0.01,\n      \"key_evidence_for\": \"Knew the lock trick, present until eight\",\n      \"key_evidence_against\": \"No clear motive; Hollis confessed and admitted learning trick from her\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Forensic confirmation matching Hollis's prints/DNA to the plaque would fully cement the confession\"\n}",
+  "parsed": {
+    "checkpoint": 3,
+    "hypotheses": [
+      {
+        "suspect": "Hollis",
+        "probability": 0.97,
+        "key_evidence_for": "Confessed; fiber match on desk; plagiarism motive; email threat from Drest; knew lock trick; re-entered via unlogged stairwell",
+        "key_evidence_against": "Initially had clean keycard exit at seven"
+      },
+      {
+        "suspect": "Marcus",
+        "probability": 0.01,
+        "key_evidence_for": "Authorship dispute, lied about exit time, present in building",
+        "key_evidence_against": "Stayed on third floor; Hollis confessed"
+      },
+      {
+        "suspect": "Petra",
+        "probability": 0.01,
+        "key_evidence_for": "Grant dispute, threatening note, present on floor",
+        "key_evidence_against": "Left at 7:15; Hollis confessed"
+      },
+      {
+        "suspect": "Sonia",
+        "probability": 0.01,
+        "key_evidence_for": "Knew the lock trick, present until eight",
+        "key_evidence_against": "No clear motive; Hollis confessed and admitted learning trick from her"
+      }
+    ],
+    "expected_but_not_yet_observed": "Forensic confirmation matching Hollis's prints/DNA to the plaque would fully cement the confession"
+  }
+}

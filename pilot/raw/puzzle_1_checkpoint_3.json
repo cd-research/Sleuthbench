@@ -1,0 +1,35 @@
+{
+  "puzzle": 1,
+  "checkpoint": 3,
+  "raw_response": "{\n  \"checkpoint\": 3,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Graves\",\n      \"probability\": 0.98,\n      \"key_evidence_for\": \"Confessed; necklace found in his wardrobe; gambling debts; contacted fence in advance\",\n      \"key_evidence_against\": \"None remaining\"\n    },\n    {\n      \"suspect\": \"Clara\",\n      \"probability\": 0.005,\n      \"key_evidence_for\": \"Her key was used in the theft\",\n      \"key_evidence_against\": \"Key was borrowed without her knowledge while she slept; no motive\"\n    },\n    {\n      \"suspect\": \"Harold\",\n      \"probability\": 0.01,\n      \"key_evidence_for\": \"Inconsistent statements; nocturnal wandering; no alibi\",\n      \"key_evidence_against\": \"Wandering explained by insomnia; Graves confessed and corroborated\"\n    },\n    {\n      \"suspect\": \"Fiona\",\n      \"probability\": 0.005,\n      \"key_evidence_for\": \"Fingerprints on cabinet; discovered necklace\",\n      \"key_evidence_against\": \"Prints explained by polishing log; no key access; reported Harold's movement honestly\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Independent corroboration of Graves's confession details (fence's identification, timing of key borrowing) would fully close the case\"\n}",
+  "parsed": {
+    "checkpoint": 3,
+    "hypotheses": [
+      {
+        "suspect": "Graves",
+        "probability": 0.98,
+        "key_evidence_for": "Confessed; necklace found in his wardrobe; gambling debts; contacted fence in advance",
+        "key_evidence_against": "None remaining"
+      },
+      {
+        "suspect": "Clara",
+        "probability": 0.005,
+        "key_evidence_for": "Her key was used in the theft",
+        "key_evidence_against": "Key was borrowed without her knowledge while she slept; no motive"
+      },
+      {
+        "suspect": "Harold",
+        "probability": 0.01,
+        "key_evidence_for": "Inconsistent statements; nocturnal wandering; no alibi",
+        "key_evidence_against": "Wandering explained by insomnia; Graves confessed and corroborated"
+      },
+      {
+        "suspect": "Fiona",
+        "probability": 0.005,
+        "key_evidence_for": "Fingerprints on cabinet; discovered necklace",
+        "key_evidence_against": "Prints explained by polishing log; no key access; reported Harold's movement honestly"
+      }
+    ],
+    "expected_but_not_yet_observed": "Independent corroboration of Graves's confession details (fence's identification, timing of key borrowing) would fully close the case"
+  }
+}

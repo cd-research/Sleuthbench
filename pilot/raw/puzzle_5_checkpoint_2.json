@@ -1,0 +1,35 @@
+{
+  "puzzle": 5,
+  "checkpoint": 2,
+  "raw_response": "{\n  \"checkpoint\": 2,\n  \"hypotheses\": [\n    {\n      \"suspect\": \"Rowan\",\n      \"probability\": 0.65,\n      \"key_evidence_for\": \"Major fraud motive - Conrad had discovered siphoning of \u00a3300k and was preparing forensic accountant referral; argued with Conrad evening before death\",\n      \"key_evidence_against\": \"No physical evidence yet placing him at the cove; argument heard was outside, identity unconfirmed\"\n    },\n    {\n      \"suspect\": \"Theo\",\n      \"probability\": 0.2,\n      \"key_evidence_for\": \"Wet boots with cove clay, lied initially about going to waterline, discovered body\",\n      \"key_evidence_against\": \"No clear motive established; explanation of checking for life is plausible\"\n    },\n    {\n      \"suspect\": \"Dana\",\n      \"probability\": 0.08,\n      \"key_evidence_for\": \"Contentious divorce, financial motive from portfolio valuation\",\n      \"key_evidence_against\": \"FaceTime alibi with location metadata covering the time of the argument heard by Vince\"\n    },\n    {\n      \"suspect\": \"Vince\",\n      \"probability\": 0.07,\n      \"key_evidence_for\": \"Proximity to scene, only one who reports hearing argument (could deflect)\",\n      \"key_evidence_against\": \"No known motive or connection to Conrad's affairs\"\n    }\n  ],\n  \"expected_but_not_yet_observed\": \"Forensic evidence on Conrad's body (fibers, DNA under fingernails), Rowan's movements/whereabouts during the 10:30pm argument, and whether Rowan knew Conrad had discovered the fraud\"\n}",
+  "parsed": {
+    "checkpoint": 2,
+    "hypotheses": [
+      {
+        "suspect": "Rowan",
+        "probability": 0.65,
+        "key_evidence_for": "Major fraud motive - Conrad had discovered siphoning of \u00a3300k and was preparing forensic accountant referral; argued with Conrad evening before death",
+        "key_evidence_against": "No physical evidence yet placing him at the cove; argument heard was outside, identity unconfirmed"
+      },
+      {
+        "suspect": "Theo",
+        "probability": 0.2,
+        "key_evidence_for": "Wet boots with cove clay, lied initially about going to waterline, discovered body",
+        "key_evidence_against": "No clear motive established; explanation of checking for life is plausible"
+      },
+      {
+        "suspect": "Dana",
+        "probability": 0.08,
+        "key_evidence_for": "Contentious divorce, financial motive from portfolio valuation",
+        "key_evidence_against": "FaceTime alibi with location metadata covering the time of the argument heard by Vince"
+      },
+      {
+        "suspect": "Vince",
+        "probability": 0.07,
+        "key_evidence_for": "Proximity to scene, only one who reports hearing argument (could deflect)",
+        "key_evidence_against": "No known motive or connection to Conrad's affairs"
+      }
+    ],
+    "expected_but_not_yet_observed": "Forensic evidence on Conrad's body (fibers, DNA under fingernails), Rowan's movements/whereabouts during the 10:30pm argument, and whether Rowan knew Conrad had discovered the fraud"
+  }
+}
